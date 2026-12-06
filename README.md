@@ -1,5 +1,7 @@
 # Nano Banana for Codex
 
+> **Current Nano Banana plugin for ChatGPT and Codex.** Ace Data Cloud now maintains the OAuth-connected plugin in NanoBananaMCP. Download its portable ZIP from the service release. Users of this legacy Codex marketplace can install the replacement separately and connect their Ace account. The tagged versions retain the original Skill and token-based setup. [Current release](https://github.com/AceDataCloud/NanoBananaMCP/releases/tag/openai-ace-nano-banana-2026.1207.0) · [Download plugin ZIP](https://github.com/AceDataCloud/NanoBananaMCP/releases/download/openai-ace-nano-banana-2026.1207.0/ace-nano-banana-2026.1207.0.zip) · [Service plugin guide](https://github.com/AceDataCloud/NanoBananaMCP/tree/main/openai)
+
 Nano banana image generation and editing in Codex, provided by **Ace Data Cloud**. This independent plugin reuses the [existing Nano Banana MCP](https://github.com/AceDataCloud/MCPs/tree/main/nanobanana); it does not duplicate the server or change its billing. It is not published or endorsed by the service brand or by OpenAI.
 
 [简体中文](readme/README_zh_Hans.md) · [Current API pricing](https://platform.acedata.cloud/models?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=nanobananacodex_readme_pricing) · [Register / sign in](https://platform.acedata.cloud/?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=nanobananacodex_readme_register)
